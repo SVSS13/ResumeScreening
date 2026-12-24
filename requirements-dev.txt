@@ -6,9 +6,9 @@ pip-audit>=2.10.1
 bandit>=1.9.4
 
 # Code Quality, Formatting & Type Checking
-ruff>=0.17.0
+ruff>=0.17.8
 
 # Advanced Testing & Benchmarking Suite
 pytest-cov>=7.1.0
-pytest-benchmark>=5.3.0
-hypothesis>=6.169.0
+pytest-benchmark>=5.3.1
+hypothesis>=6.177.1
